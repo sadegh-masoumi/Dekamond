@@ -1,0 +1,26 @@
+# Ignore git files
+.git
+.gitignore
+
+# Ignore local dev env
+.env
+.env.local
+
+# Ignore docs not needed in container
+README.md
+docker-compose.yml
+
+# Ignore test and editor junk
+*.log
+*.out
+*.test
+*.swp
+*.swo
+.idea
+.vscode
+
+# Ignore vendor dir (use go modules instead)
+vendor/
+
+# Ignore build artifacts
+/app
